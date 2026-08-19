@@ -2,9 +2,9 @@
 
 ## Business Scenario
 
-An e-commerce company runs steady traffic on a normal day — but during promotions and flash sales, demand spikes sharply and unpredictably. A single web server can't absorb that swing: it either sits over-provisioned and wastes cost on quiet days, or it falls over under load during the exact moments that matter most for revenue.
+An e-commerce company runs steady traffic on a normal day but during promotions and flash sales, demand spikes sharply and unpredictably. A single web server can't absorb that swing: it either sits over-provisioned and wastes cost on quiet days, or it falls over under load during the exact moments that matter most for revenue.
 
-**The requirement:** a platform that distributes incoming traffic across multiple web servers and can scale compute resources horizontally — adding capacity automatically when demand rises, and scaling back down when it settles — without downtime or a single point of failure.
+**The requirement:** a platform that distributes incoming traffic across multiple web servers and can scale compute resources horizontally adding capacity automatically when demand rises, and scaling back down when it settles — without downtime or a single point of failure.
 
 ## Solution
 
